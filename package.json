@@ -1,0 +1,16 @@
+{
+  "name": "andijan-nexus-render-v5",
+  "version": "5.0.0",
+  "description": "ANDIJAN NEXUS v5: Render-ready backend + 14 sections + courses & lessons catalog",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
